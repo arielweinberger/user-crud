@@ -16,7 +16,7 @@
     "bunyan": "^1.8.12",
     "express": "^4.17.1",
     "express-request-id": "^1.4.1",
-    "express-validator": "^6.3.1",
+    "express-validator": "^6.15.0",
     "http-errors": "^1.7.3",
     "mongoose": "^5.8.9"
   },
